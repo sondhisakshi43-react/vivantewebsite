@@ -1,0 +1,125 @@
+curl 'https://www.lohono.com/api/property/locations' \
+  -H 'accept: application/json' \
+  -H 'accept-language: en-GB,en-US;q=0.9,en;q=0.8' \
+  -H 'cache-control: no-cache' \
+  -b '_gcl_au=1.1.290150097.1770399251; _gid=GA1.2.1855861080.1770399251; _fbp=fb.1.1770399251983.989426317329972477; WZRK_G=4672c4cdbd214325aa6dd600869e3aa7; _clck=svm8us%5E2%5Eg3d%5E0%5E2228; perf_dv6Tr4n=1; _gat_UA-152747952-1=1; _ga=GA1.1.1741131948.1770399251; WZRK_S_6KK-66K-646Z=%7B%22p%22%3A2%2C%22s%22%3A1770479524%2C%22t%22%3A1770479644%7D; _uetsid=0ccbd050038211f1a39e27f256818509; _uetvid=0ccc1a30038211f1b74fb32c19603584; cto_bundle=DwUCYF9iaWQ3YWNMJTJCUDY4cyUyRkdEQUpNMVlxTzFKNkxCT010dWptZjJFakZJNmdSY3hlbk94VzVzYmVpejMlMkZCOGZwdFpiRUxtQm1XQjIlMkJmNHA5SzBQdmpPcXNidzJpazRmZmQxYzVSVHJpN0hWdE5mcXZ6SUc2bWFFZDZ5OFNXTkVKMDcyQUI3ZE9tWEN5ZTclMkY2YnFyM2RPWklBJTNEJTNE; _clsk=h8lnar%5E1770479644957%5E2%5E1%5Eb.clarity.ms%2Fcollect; _ga_LXJNVRWFS0=GS2.1.s1770479524$o10$g1$t1770479684$j17$l0$h0; AWSALB=1oeRXaaQRiryynTs5FGGsGm3iraob3LOFXvAD8FlddInznio9xKFpMKnxl3jUvZ2Uv1Yjhuj+K8OXWLDUxf5VfzEQeRP7xjs9zBUDMYStYHIDsW0xOakq0eVuSZd; AWSALBCORS=1oeRXaaQRiryynTs5FGGsGm3iraob3LOFXvAD8FlddInznio9xKFpMKnxl3jUvZ2Uv1Yjhuj+K8OXWLDUxf5VfzEQeRP7xjs9zBUDMYStYHIDsW0xOakq0eVuSZd' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.lohono.com/?modal_id=' \
+  -H 'sec-ch-ua: "Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "Android"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36'
+  {
+    "error": null,
+    "response": [
+        {
+            "name": "South Goa",
+            "slug": "india-south-goa",
+            "coming_soon": false,
+            "property_count": 2,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/india-south-goa/Sub_banner_South_Goa.webp"
+        },
+        {
+            "name": "Goa",
+            "slug": "india-goa",
+            "coming_soon": false,
+            "property_count": 93,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/goa/Goa.jpg"
+        },
+        {
+            "name": "Srinagar / Pahalgam",
+            "slug": "india-srinagar",
+            "coming_soon": false,
+            "property_count": 3,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/srinagar/Sri_Nagar.jpg"
+        },
+        {
+            "name": "Mussoorie / Dehradun",
+            "slug": "india-mussoorie",
+            "coming_soon": false,
+            "property_count": 4,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/mussoorie/IMG_9431.jpg"
+        },
+        {
+            "name": "Lonavala / Khandala",
+            "slug": "india-lonavala",
+            "coming_soon": false,
+            "property_count": 10,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/lonavala/Lonavala.jpg"
+        },
+        {
+            "name": "Coonoor",
+            "slug": "india-coonoor",
+            "coming_soon": false,
+            "property_count": 15,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/coonoor/Coonoor.jpg"
+        },
+        {
+            "name": "Alibaug",
+            "slug": "india-alibaug",
+            "coming_soon": false,
+            "property_count": 16,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/alibaug/Alibaug.jpg"
+        },
+        {
+            "name": "Karjat",
+            "slug": "india-karjat",
+            "coming_soon": false,
+            "property_count": 2,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/karjat/Karjat.jpg"
+        },
+        {
+            "name": "Jim Corbett",
+            "slug": "india-jimcorbett",
+            "coming_soon": false,
+            "property_count": 1,
+            "country": "India",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/india-jimcorbett/pathway-middle-green-leafed-trees-with-sun-shining-through-branches__3_.png"
+        },
+        {
+            "name": "Bali",
+            "slug": "indonesia-bali",
+            "coming_soon": false,
+            "property_count": 86,
+            "country": "Indonesia",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/bali/Bali.jpg"
+        },
+        {
+            "name": "Italy",
+            "slug": "europe-italy",
+            "coming_soon": false,
+            "property_count": 6,
+            "country": "Italy",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/europe-italy/Italy_thumb.webp"
+        },
+        {
+            "name": "Phuket",
+            "slug": "thailand-phuket",
+            "coming_soon": false,
+            "property_count": 42,
+            "country": "Thailand",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/phuket/Phuket.jpg"
+        },
+        {
+            "name": "Koh Samui",
+            "slug": "thailand-koh-samui",
+            "coming_soon": false,
+            "property_count": 17,
+            "country": "Thailand",
+            "thumbnail": "https://d3oo9u3p09egds.cloudfront.net//rental_location/koh-samui/Koh_Samui.jpg"
+        }
+    ],
+    "paginate": null
+}

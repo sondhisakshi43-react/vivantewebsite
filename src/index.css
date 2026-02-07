@@ -1,0 +1,28 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Poppins body text ke liye professional lagta hai */
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  /* Playfair Display headings ko luxury look deta hai */
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+/* Scroll behavior smooth rakho */
+html {
+  scroll-behavior: smooth;
+}
